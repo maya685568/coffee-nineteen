@@ -1,0 +1,95 @@
+    :root{
+      --bg:#f6efe6;
+      --cream:#fff8f0;
+      --coffee-1:#6b3e26; /* dark */
+      --coffee-2:#8b5a3c; /* mid */
+      --accent:#dba86a; /* caramel */
+      --muted:#6b6b6b;
+      --card-shadow: 0 8px 24px rgba(102,72,54,0.12);
+      font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing: border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg),#efe6d9);
+      color:var(--coffee-1);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:20px 28px;
+      background: linear-gradient(90deg, rgba(107,62,38,0.05), rgba(139,90,60,0.03));
+      position:sticky; top:0; z-index:40;
+      backdrop-filter: blur(4px);
+    }
+    .brand{
+      display:flex; gap:12px; align-items:center;
+    }
+    .logo{
+      height:46px; width:46px; border-radius:10px; background:linear-gradient(135deg,var(--coffee-1),var(--coffee-2));
+      display:flex; align-items:center; justify-content:center; color:var(--cream); font-weight:700; font-family:'Playfair Display';
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+    nav a{margin-left:18px; text-decoration:none; color:var(--coffee-1); font-weight:600}
+    nav a:hover{color:var(--accent)}
+
+    /* HERO */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:center;
+      padding:48px 6vw;
+      max-width:1200px; margin:20px auto;
+    }
+    .hero-card{
+      background:var(--cream);
+      padding:28px; border-radius:18px; box-shadow:var(--card-shadow);
+    }
+    h1{font-family:'Playfair Display', serif; margin:0 0 10px; font-size:36px; color:var(--coffee-1)}
+    p.lead{color:var(--muted); margin:0 0 18px}
+    .cta-row{display:flex; gap:12px; margin-top:6px}
+    .btn{
+      border:0; padding:10px 16px; border-radius:10px; font-weight:700; cursor:pointer;
+    }
+    .btn-primary{background:var(--coffee-1); color:var(--cream)}
+    .btn-outline{background:transparent; border:2px solid var(--coffee-2); color:var(--coffee-2)}
+
+    .cup-visual{
+      width:100%; height:100%; max-width:420px; border-radius:18px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:var(--card-shadow);
+      background: linear-gradient(180deg, #fff 0%, #f3e7dd 100%);
+    }
+    .cup-visual img{width:100%; height:100%; object-fit:cover}
+
+    /* PROJECTS */
+    .section{max-width:1200px; margin:28px auto; padding:0 6vw}
+    .projects-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px}
+    .project{background:var(--cream); padding:16px; border-radius:12px; box-shadow: 0 6px 18px rgba(139,90,60,0.06); transition:transform .28s ease;}
+    .project:hover{transform:translateY(-6px)}
+    .project img{width:100%; height:140px; object-fit:cover; border-radius:8px}
+    .project h3{margin:12px 0 6px; font-size:18px}
+    .project p{margin:0; color:var(--muted); font-size:14px}
+
+    /* SKILLS & CONTACT */
+    .two-col{display:grid; grid-template-columns:1fr 320px; gap:18px}
+    .skills{background:transparent}
+    .skill-list{display:flex; gap:10px; flex-wrap:wrap}
+    .chip{background:linear-gradient(90deg, rgba(219,168,106,0.12), rgba(139,90,60,0.06)); padding:8px 12px; border-radius:999px; font-weight:600}
+
+    .contact-card{background:var(--coffee-1); color:var(--cream); padding:18px; border-radius:12px; box-shadow:var(--card-shadow)}
+    .contact-card input,.contact-card textarea{width:100%; padding:10px;border-radius:8px;border:0;margin-top:8px}
+    .contact-card input::placeholder{color:rgba(255,255,255,0.8)}
+
+    footer{padding:28px 6vw; text-align:center; color:var(--muted); font-size:14px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr; padding:28px 5vw}
+      .two-col{grid-template-columns:1fr}
+      nav a{display:none}
+      header{padding:14px 16px}
+    }
